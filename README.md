@@ -1,0 +1,2 @@
+# thomas-fritsch
+about myself
